@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-04T00:01:04.689Z",
-    "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n49 source(s) reachable, 7 not.\nNot reachable right now:\n• OVERHAULED Games - Pokemon 30th Anniversary (confirmed bot-blocked)\n• Kmart - Pokemon TCG search\n• Mr Toys Toyworld - Pokemon TCG (confirmed bot-blocked)\n• Pokemon Center Australia - TCG\n• EB Games - Pokemon TCG featured page\n• TCG Collectors Australia - Pokemon\n• ZiNG Pop Culture - Pokemon TCG\n\n🧪 Self-test: 24/24 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
-  },
-  {
     "timestamp": "2026-10-04T01:55:34.287Z",
     "message": "🆕 <b>New listing(s) detected</b>\nDrop Store Collectables - Pokemon (confirmed Shopify)\n\n• Shrouded Fable Booster Bundle | Pokemon TCG — $189.95 (listed, not yet orderable)\n  https://dropstore.com.au/products/shrouded-fable-booster-bundle"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-11-30T04:14:18.224Z",
     "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n46 source(s) reachable, 0 blocked, 0 other failures.\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 979 sealed listings this run (176 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n⚠️ Self-test: 33/34 checks passed.\nFailed: Alerts are compact, grouped by store, with tappable names and no raw URLs\n\nNo separate message means nothing new to report today."
+  },
+  {
+    "timestamp": "2026-11-30T15:39:20.836Z",
+    "message": "🚨 <b>BACK IN STOCK</b>\n\n<b>Light of Cards</b>\n🔥 <a href=\"https://lightofcards.com.au/products/sealed-pokemon-tcg-mega-evolution-me06-delta-reign-elite-trainer-box\">[Sealed] Pokémon TCG - Mega Evolution ME06 - Delta Reign Elite Trainer Box</a> — <b>$107.00</b> <i>(RRP ~$110)</i>\n🔥 <a href=\"https://lightofcards.com.au/products/sealed-pokemon-tcg-mega-evolution-me06-delta-reign-booster-box\">[Sealed] Pokémon TCG - Mega Evolution ME06 - Delta Reign Booster Box</a> — <b>$213.00</b> <i>(RRP ~$250)</i>\n\n🆕 <b>NEW LISTINGS</b>\n\n<b>Eclipse Games</b>\n🔥 <a href=\"https://eclipsegames.com.au/products/pokemon-tcg-mega-evolution-pitch-black-booster-bundle\">TCG Mega Evolution Pitch Black Booster Bundle</a> — <b>$46.00</b> <i>(RRP ~$55)</i>"
   }
 ]
