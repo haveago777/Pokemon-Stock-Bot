@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-05T00:02:07.604Z",
-    "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n48 source(s) reachable, 8 not.\nNot reachable right now:\n• OVERHAULED Games - Pokemon 30th Anniversary (confirmed bot-blocked)\n• Amazon AU - Pokemon TCG search (unreliable, heavy bot-blocking)\n• Mr Toys Toyworld - Pokemon TCG (confirmed bot-blocked)\n• EB Games - Pokemon TCG featured page\n• Kmart - Pokemon TCG search\n• Pokemon Center Australia - TCG\n• TCG Collectors Australia - Pokemon\n• ZiNG Pop Culture - Pokemon TCG\n\n🧪 Self-test: 29/29 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
-  },
-  {
     "timestamp": "2026-10-05T01:35:39.130Z",
     "message": "🚨 <b>Back in stock</b>\nLight of Cards (confirmed Shopify)\n\n• Pokemon TCG MEGA - M6a - 30th Celebration Booster Box - JP — $329.99 (~+10% over retail)\n  https://lightofcards.com.au/products/sealed-pokemon-tcg-m6a-30th-celebration-booster-box-jp"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-05T12:26:02.228Z",
     "message": "🆕 <b>NEW LISTINGS</b>\n\n<b>One Stop Poke Shop (Sydney, confirmed Shopify)</b>\n🔥 🇯🇵 <a href=\"https://onestoppokeshop.com.au/products/pokemon-tcg-mega-m7-aura-seeker-booster-box-japanese-pokemon-tcg\">MEGA M7 Aura Seeker Booster Box - Japanese Pokemon TCG</a> — <b>$100.00</b> <i>(JP ref ~$160)</i>"
+  },
+  {
+    "timestamp": "2026-12-06T00:01:27.636Z",
+    "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n45 source(s) reachable, 0 blocked, 1 other failures.\n\n⚠️ Other failures (1):\n• Good Games TCG - Pokemon (product feed)\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 857 sealed listings this run (173 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
   }
 ]
