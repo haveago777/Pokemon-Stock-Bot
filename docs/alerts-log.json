@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-05T22:20:38.689Z",
-    "message": "🆕 <b>New listing(s) detected</b>\nGD Games - Pokemon (confirmed Shopify)\n\n• Pokemon 30th Celebration Poster Box - Pokemon TCG — $99.95 (in stock)\n  https://www.gdgames.com.au/products/pokemon-30th-celebration-poster-box-pokemon-tcg"
-  },
-  {
     "timestamp": "2026-10-05T23:30:58.648Z",
     "message": "🚨 <b>Back in stock</b>\nLight of Cards (confirmed Shopify)\n\n• Pokemon TCG MEGA - M6a - 30th Celebration Booster Box - JP — $329.99 (~+10% over retail)\n  https://lightofcards.com.au/products/sealed-pokemon-tcg-m6a-30th-celebration-booster-box-jp"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-08T02:41:05.750Z",
     "message": "🆕 <b>NEW LISTINGS</b>\n\n<b>Raptor Games</b>\n🔥 🇯🇵 <a href=\"https://raptorgames.com/products/japanese-aura-seeker-pokemon-tcg-booster-box\">[Japanese] Aura Seeker Pokemon TCG Booster Box</a> — <b>$130.00</b> <i>(JP ref ~$160)</i>"
+  },
+  {
+    "timestamp": "2026-12-08T23:01:31.694Z",
+    "message": "🚨 <b>BACK IN STOCK</b>\n\n<b>Gameology - Pokemon Preorders</b>\n🔥 <a href=\"https://www.gameology.com.au/products/pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box\">TCG Mega Evolution Flowing Fists Elite Trainer Box</a> — <b>$129.95</b> <i>(RRP ~$125)</i>  📈+4%"
   }
 ]
