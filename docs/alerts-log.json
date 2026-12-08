@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-05T11:40:39.178Z",
-    "message": "🚨 <b>Back in stock</b>\nX-Playground - Trading Cards (confirmed Shopify)\n\n• Pokémon TCG: MEGA 30th Celebration Booster Pack (Japanese) — $14.00\n  https://x-playground.com/products/pokemon-tcg-mega-30th-celebration-booster-pack-japanese"
-  },
-  {
     "timestamp": "2026-10-05T19:51:14.938Z",
     "message": "🚨 <b>Back in stock</b>\nLight of Cards (confirmed Shopify)\n\n• Pokemon TCG MEGA - M6a - 30th Celebration Booster Box - JP — $346.49 (~+15% over retail)\n  https://lightofcards.com.au/products/sealed-pokemon-tcg-m6a-30th-celebration-booster-box-jp"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-07T08:46:11.039Z",
     "message": "🆕 <b>NEW LISTINGS</b>\n\n<b>Card Traders Australia - Pokemon Sealed</b>\n🔥 <a href=\"https://cardtradersaustralia.com.au/products/pokemon-glorious-victors-booster-box-1st-edition\">Glorious Victors Booster Box [1st Edition]</a> — <b>$120.00</b> <i>(RRP ~$250)</i>"
+  },
+  {
+    "timestamp": "2026-12-08T00:01:30.347Z",
+    "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n45 source(s) reachable, 0 blocked, 1 other failures.\n\n⚠️ Other failures (1):\n• Good Games TCG - Pokemon (product feed)\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 855 sealed listings this run (172 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
   }
 ]
