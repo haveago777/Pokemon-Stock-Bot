@@ -1,13 +1,5 @@
 [
   {
-    "timestamp": "2026-10-06T00:02:38.901Z",
-    "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n47 source(s) reachable, 9 not.\nNot reachable right now:\n• Amazon AU - Pokemon TCG search (unreliable, heavy bot-blocking)\n• OVERHAULED Games - Pokemon 30th Anniversary (confirmed bot-blocked)\n• Kmart - Pokemon TCG search\n• Mr Toys Toyworld - Pokemon TCG (confirmed bot-blocked)\n• EB Games - Pokemon TCG featured page\n• Pokemon Center Australia - TCG\n• TCG Collectors Australia - Pokemon\n• ZiNG Pop Culture - Pokemon TCG\n• Mighty Collectibles - Pokemon (WooCommerce, page watch)\n\n🧪 Self-test: 29/29 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
-  },
-  {
-    "timestamp": "2026-10-06T00:30:54.801Z",
-    "message": "🚨 <b>Back in stock</b>\nLight of Cards (confirmed Shopify)\n\n• Pokemon TCG MEGA - M6a - 30th Celebration Booster Box - JP — $329.99 (~+10% over retail)\n  https://lightofcards.com.au/products/sealed-pokemon-tcg-m6a-30th-celebration-booster-box-jp"
-  },
-  {
     "timestamp": "2026-10-06T02:05:37.179Z",
     "message": "🆕 <b>New listing(s) detected</b>\nThe Card Cave - Pokemon\n\n• POKEMON TCG - Mew 00B ME 30th Celebration - RGB Rare — $0.00 (listed, not yet orderable)\n  https://thecardcave.com.au/products/pokemon-tcg-mew-00b-me-30th-celebration-rgb-rare\n• POKEMON TCG - Mew 00G ME 30th Celebration - RGB Rare — $0.00 (listed, not yet orderable)\n  https://thecardcave.com.au/products/pokemon-tcg-mew-00g-me-30th-celebration-rgb-rare\n• POKEMON TCG - Mew 00R ME 30th Celebration - RGB Rare — $0.00 (listed, not yet orderable)\n  https://thecardcave.com.au/products/pokemon-tcg-mew-00r-me-30th-celebration-rgb-rare"
   },
@@ -1198,5 +1190,13 @@
   {
     "timestamp": "2026-12-09T00:01:29.012Z",
     "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Good Games TCG - Pokemon (product feed)\n• Big W - Pokemon TCG\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 863 sealed listings this run (178 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
+  },
+  {
+    "timestamp": "2026-12-09T00:41:14.460Z",
+    "message": "📍 <b>NEARBY CHECK</b> (3216)\nKmart has orderable sealed stock online.\nLocal stores to check:\n• Kmart Waurn Ponds\n• Kmart Belmont\n• Kmart Corio\n\n• <a href=\"https://www.kmart.com.au/product/pokemon-trading-card-game:-mega-evolution-ascended-heroes-elite-trainer-box-43718672/\">Trading Card Game: Mega Evolution Ascended Heroes Elite Trainer Box</a> — $99.00\n\n<i>Online stock ≠ guaranteed in every store. Call or check click &amp; collect before driving.</i>"
+  },
+  {
+    "timestamp": "2026-12-09T00:41:19.664Z",
+    "message": "🆕 <b>NEW LISTINGS</b>\n\n<b>Kmart - Pokemon TCG (Constructor API)</b>\n🔥 <a href=\"https://www.kmart.com.au/product/pokemon-trading-card-game:-mega-evolution-ascended-heroes-elite-trainer-box-43718672/\">Trading Card Game: Mega Evolution Ascended Heroes Elite Trainer Box</a> — <b>$99.00</b> <i>(RRP ~$125)</i>"
   }
 ]
