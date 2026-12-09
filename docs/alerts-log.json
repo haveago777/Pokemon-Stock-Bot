@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-06T02:05:37.179Z",
-    "message": "🆕 <b>New listing(s) detected</b>\nThe Card Cave - Pokemon\n\n• POKEMON TCG - Mew 00B ME 30th Celebration - RGB Rare — $0.00 (listed, not yet orderable)\n  https://thecardcave.com.au/products/pokemon-tcg-mew-00b-me-30th-celebration-rgb-rare\n• POKEMON TCG - Mew 00G ME 30th Celebration - RGB Rare — $0.00 (listed, not yet orderable)\n  https://thecardcave.com.au/products/pokemon-tcg-mew-00g-me-30th-celebration-rgb-rare\n• POKEMON TCG - Mew 00R ME 30th Celebration - RGB Rare — $0.00 (listed, not yet orderable)\n  https://thecardcave.com.au/products/pokemon-tcg-mew-00r-me-30th-celebration-rgb-rare"
-  },
-  {
     "timestamp": "2026-10-06T02:45:40.313Z",
     "message": "🆕 <b>New listing(s) detected</b>\nRaptor Games - Pokemon\n\n• Mewtwo V SWSH229 Promo Sword & Shield Promo Holo NM/M — $15.00 (in stock)\n  https://raptorgames.com/products/mewtwo-v-swsh229-promo-sword-shield-promo-holo-nmm-838247\n• Buzzwole SV24/SV94 Shiny Rare Hidden Fates Shiny Vault NM/M — $8.00 (in stock)\n  https://raptorgames.com/products/buzzwole-sv24sv94-shiny-rare-hidden-fates-shiny-vault-nmm-901601\n• Xurkitree SV14/SV94 Shiny Rare Hidden Fates Shiny Vault NM/M — $8.00 (in stock)\n  https://raptorgames.com/products/xurkitree-sv14sv94-shiny-rare-hidden-fates-shiny-vault-nmm-331675"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-09T00:41:19.664Z",
     "message": "🆕 <b>NEW LISTINGS</b>\n\n<b>Kmart - Pokemon TCG (Constructor API)</b>\n🔥 <a href=\"https://www.kmart.com.au/product/pokemon-trading-card-game:-mega-evolution-ascended-heroes-elite-trainer-box-43718672/\">Trading Card Game: Mega Evolution Ascended Heroes Elite Trainer Box</a> — <b>$99.00</b> <i>(RRP ~$125)</i>"
+  },
+  {
+    "timestamp": "2026-12-09T03:31:19.691Z",
+    "message": "🚨 <b>BACK IN STOCK</b>\n\n<b>Low Pop Trading Co</b>\n🔥 🇯🇵 <a href=\"https://www.lowpop.com.au/products/pokemon-jp-aura-seeker-booster-box\">JP Aura Seeker Booster Box</a> — <b>$109.99</b> <i>(JP ref ~$160)</i>"
   }
 ]
