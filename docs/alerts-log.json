@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-06T03:56:10.307Z",
-    "message": "🆕 <b>New listing(s) detected</b>\nGD Games - Pokemon (confirmed Shopify)\n\n• 30th Celebration Espeon ex & Umbreon ex Display Box - Japanese Pokemon TCG — $279.95 (in stock)\n  https://www.gdgames.com.au/products/pokemon-30th-espeon-ex-umbreon-ex-display-box-japanese-pokemon-tcg"
-  },
-  {
     "timestamp": "2026-10-06T04:01:06.559Z",
     "message": "🆕 <b>New listing(s) detected</b>\nRaptor Games - Pokemon\n\n• PREORDER: Pokemon TCG: Mega Evolution Delta Reign Booster Box — $360.00 (~+20% over retail) (in stock)\n  https://raptorgames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-11T00:01:34.386Z",
     "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Big W - Pokemon TCG\n• Good Games TCG - Pokemon (product feed)\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 861 sealed listings this run (176 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
+  },
+  {
+    "timestamp": "2026-12-11T01:36:04.881Z",
+    "message": "🚨 <b>BACK IN STOCK</b>\n\n<b>Troll Australia</b>\n🔥 <a href=\"https://www.trollaustralia.com.au/products/aura-seeker-booster-box\">Aura Seeker Booster Box</a> — <b>$99.00</b> <i>(RRP ~$250)</i>"
   }
 ]
