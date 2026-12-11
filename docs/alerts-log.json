@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-06T04:01:06.559Z",
-    "message": "🆕 <b>New listing(s) detected</b>\nRaptor Games - Pokemon\n\n• PREORDER: Pokemon TCG: Mega Evolution Delta Reign Booster Box — $360.00 (~+20% over retail) (in stock)\n  https://raptorgames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box"
-  },
-  {
     "timestamp": "2026-10-06T04:01:06.598Z",
     "message": "🆕 <b>New listing(s) detected</b>\nThe Card Cave - Pokemon\n\n• POKEMON TCG JAPANESE - Basic Grass Energy GRA M6a MEGA Expansion 30th Celebration - Futuristic Rare — $0.00 (listed, not yet orderable)\n  https://thecardcave.com.au/products/pokemon-tcg-japanese-basic-grass-energy-gra-m6a-mega-expansion-30th-celebration-futuristic-rare\n• POKEMON TCG JAPANESE - Basic Darkness Energy DAR M6a MEGA Expansion 30th Celebration - Futuristic Rare — $0.00 (listed, not yet orderable)\n  https://thecardcave.com.au/products/pokemon-tcg-japanese-basic-darkness-energy-dar-m6a-mega-expansion-30th-celebration-futuristic-rare"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-11T01:36:04.881Z",
     "message": "🚨 <b>BACK IN STOCK</b>\n\n<b>Troll Australia</b>\n🔥 <a href=\"https://www.trollaustralia.com.au/products/aura-seeker-booster-box\">Aura Seeker Booster Box</a> — <b>$99.00</b> <i>(RRP ~$250)</i>"
+  },
+  {
+    "timestamp": "2026-12-11T03:56:02.363Z",
+    "message": "🚨 <b>BACK IN STOCK</b>\n\n<b>The Card Cave</b>\n🔥 🇯🇵 <a href=\"https://thecardcave.com.au/products/pokemon-tcg-japanese-scarlet-violet-mega-brave-m1l-booster-box\">TCG JAPANESE - Scarlet &amp; Violet - Mega Brave - M1L - Booster Box</a> — <b>$119.99</b> <i>(JP ref ~$160)</i>"
   }
 ]
