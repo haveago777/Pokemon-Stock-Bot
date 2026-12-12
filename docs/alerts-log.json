@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-06T06:20:55.699Z",
-    "message": "🆕 <b>New listing(s) detected</b>\nLow Pop Trading Co - Pokemon (confirmed Shopify)\n\n• Pokemon TCG 30th Poster Collection — $82.00 (in stock)\n  https://www.lowpop.com.au/products/pokemon-tcg-30th-poster-collection\n• Pokemon TCG 30th Celebration Binder Collection — $130.00 (in stock)\n  https://www.lowpop.com.au/products/pokemon-tcg-30th-celebration-binder-collection"
-  },
-  {
     "timestamp": "2026-10-06T06:40:43.736Z",
     "message": "🆕 <b>New listing(s) detected</b>\nLow Pop Trading Co - Pokemon (confirmed Shopify)\n\n• Pokémon TCG: Shrouded Fable Booster Bundle — $75.00 (~+25% over retail) (in stock)\n  https://www.lowpop.com.au/products/pokemon-tcg-shrouded-fable-booster-bundle"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-12T00:01:39.559Z",
     "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Big W - Pokemon TCG\n• Good Games TCG - Pokemon (product feed)\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 861 sealed listings this run (189 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
+  },
+  {
+    "timestamp": "2026-12-12T02:11:04.739Z",
+    "message": "📍 <b>NEARBY SIGNAL</b> (3216)\nNearby - EB Games Pokemon\n• postcode 3216 mentioned\nhttps://www.ebgames.com.au/featured/pokemon-trading-card-game\n<i>Open the page and enter your postcode to confirm store stock.</i>"
   }
 ]
