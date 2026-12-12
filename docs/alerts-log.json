@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-06T05:10:43.236Z",
-    "message": "🚨 <b>Back in stock</b>\nLight of Cards (confirmed Shopify)\n\n• Pokémon TCG - Mega Kangaskhan ex Box — $104.99\n  https://lightofcards.com.au/products/pokemon-tcg-mega-kangaskhan-ex-box\n• Pokémon TCG - Mega Lucario Ex Premium Figure Collection — $146.99\n  https://lightofcards.com.au/products/pokemon-tcg-mega-lucario-ex-premium-figure-collection\n• Pokemon TCG MEGA - M6a - 30th Celebration Booster Box - JP — $346.49 (~+15% over retail)\n  https://lightofcards.com.au/products/sealed-pokemon-tcg-m6a-30th-celebration-booster-box-jp"
-  },
-  {
     "timestamp": "2026-10-06T06:20:55.699Z",
     "message": "🆕 <b>New listing(s) detected</b>\nLow Pop Trading Co - Pokemon (confirmed Shopify)\n\n• Pokemon TCG 30th Poster Collection — $82.00 (in stock)\n  https://www.lowpop.com.au/products/pokemon-tcg-30th-poster-collection\n• Pokemon TCG 30th Celebration Binder Collection — $130.00 (in stock)\n  https://www.lowpop.com.au/products/pokemon-tcg-30th-celebration-binder-collection"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-11T10:58:01.208Z",
     "message": "🆕 <b>NEW LISTINGS</b>\n\n<b>One Stop Poke Shop (Sydney, confirmed Shopify)</b>\n🔥 <a href=\"https://onestoppokeshop.com.au/products/pokemon-tcg-chaos-rising-elite-trainer-box\">Chaos Rising Elite Trainer Box</a> — <b>$120.00</b> <i>(RRP ~$125)</i>"
+  },
+  {
+    "timestamp": "2026-12-12T00:01:39.559Z",
+    "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Big W - Pokemon TCG\n• Good Games TCG - Pokemon (product feed)\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 861 sealed listings this run (189 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
   }
 ]
