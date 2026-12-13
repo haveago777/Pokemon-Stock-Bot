@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-06T06:40:43.736Z",
-    "message": "🆕 <b>New listing(s) detected</b>\nLow Pop Trading Co - Pokemon (confirmed Shopify)\n\n• Pokémon TCG: Shrouded Fable Booster Bundle — $75.00 (~+25% over retail) (in stock)\n  https://www.lowpop.com.au/products/pokemon-tcg-shrouded-fable-booster-bundle"
-  },
-  {
     "timestamp": "2026-10-06T10:01:04.250Z",
     "message": "🆕 <b>New listing(s) detected</b>\nPokeTrader Australia\n\n• Pokémon TCG: Ascended Heroes Tin [ONE AT RANDOM] — $89.00 (~+27% over retail) (in stock)\n  https://www.poketrader.com.au/products/pokemon-tcg-ascended-heroes-tine"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-12T02:11:04.739Z",
     "message": "📍 <b>NEARBY SIGNAL</b> (3216)\nNearby - EB Games Pokemon\n• postcode 3216 mentioned\nhttps://www.ebgames.com.au/featured/pokemon-trading-card-game\n<i>Open the page and enter your postcode to confirm store stock.</i>"
+  },
+  {
+    "timestamp": "2026-12-13T00:01:36.330Z",
+    "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Big W - Pokemon TCG\n• Good Games TCG - Pokemon (product feed)\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 859 sealed listings this run (183 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
   }
 ]
