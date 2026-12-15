@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-06T21:25:33.690Z",
-    "message": "🆕 <b>New listing(s) detected</b>\nTreasure Collectables (confirmed Shopify)\n\n🔥 • Pokémon TCG: Mega Evolution— Pitch Black Elite Trainer Box *Minor Defect* — $109.95 (in stock)\n  https://www.treasurecollectables.com.au/products/pokemon-tcg-mega-evolution-pitch-black-elite-trainer-box-pre-order"
-  },
-  {
     "timestamp": "2026-10-06T23:50:43.375Z",
     "message": "🚨 <b>Back in stock</b>\nLight of Cards (confirmed Shopify)\n\n• Pokémon TCG - Mega Kangaskhan ex Box — $104.99\n  https://lightofcards.com.au/products/pokemon-tcg-mega-kangaskhan-ex-box\n• Pokémon TCG - Mega Lucario Ex Premium Figure Collection — $146.99\n  https://lightofcards.com.au/products/pokemon-tcg-mega-lucario-ex-premium-figure-collection\n• Pokemon TCG MEGA - M6a - 30th Celebration Booster Box - JP — $346.49 (~+15% over retail)\n  https://lightofcards.com.au/products/sealed-pokemon-tcg-m6a-30th-celebration-booster-box-jp"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-15T00:04:01.623Z",
     "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Good Games TCG - Pokemon (product feed)\n• Big W - Pokemon TCG\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 858 sealed listings this run (185 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
+  },
+  {
+    "timestamp": "2026-12-15T06:43:30.643Z",
+    "message": "🆕 <b>NEW LISTINGS</b>\n\n<b>Drop Store Collectables</b>\n🔥 <a href=\"https://dropstore.com.au/products/delta-reign-elite-trainer-box-box-damage-pokemon-tcg\">Delta Reign Elite Trainer Box (Box Damage)</a> — <b>$250.00</b> <i>(RRP ~$125)</i>  📈+100%"
   }
 ]
