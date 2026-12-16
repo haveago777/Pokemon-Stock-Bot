@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-06T23:50:43.375Z",
-    "message": "🚨 <b>Back in stock</b>\nLight of Cards (confirmed Shopify)\n\n• Pokémon TCG - Mega Kangaskhan ex Box — $104.99\n  https://lightofcards.com.au/products/pokemon-tcg-mega-kangaskhan-ex-box\n• Pokémon TCG - Mega Lucario Ex Premium Figure Collection — $146.99\n  https://lightofcards.com.au/products/pokemon-tcg-mega-lucario-ex-premium-figure-collection\n• Pokemon TCG MEGA - M6a - 30th Celebration Booster Box - JP — $346.49 (~+15% over retail)\n  https://lightofcards.com.au/products/sealed-pokemon-tcg-m6a-30th-celebration-booster-box-jp"
-  },
-  {
     "timestamp": "2026-10-07T00:01:07.721Z",
     "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n49 source(s) reachable, 7 not.\nNot reachable right now:\n• OVERHAULED Games - Pokemon 30th Anniversary (confirmed bot-blocked)\n• TCG Collectors Australia - Pokemon\n• Mr Toys Toyworld - Pokemon TCG (confirmed bot-blocked)\n• Kmart - Pokemon TCG search\n• EB Games - Pokemon TCG featured page\n• Pokemon Center Australia - TCG\n• ZiNG Pop Culture - Pokemon TCG\n\n🧪 Self-test: 29/29 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-15T06:43:30.643Z",
     "message": "🆕 <b>NEW LISTINGS</b>\n\n<b>Drop Store Collectables</b>\n🔥 <a href=\"https://dropstore.com.au/products/delta-reign-elite-trainer-box-box-damage-pokemon-tcg\">Delta Reign Elite Trainer Box (Box Damage)</a> — <b>$250.00</b> <i>(RRP ~$125)</i>  📈+100%"
+  },
+  {
+    "timestamp": "2026-12-16T00:03:54.326Z",
+    "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Good Games TCG - Pokemon (product feed)\n• Big W - Pokemon TCG\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 856 sealed listings this run (170 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
   }
 ]
