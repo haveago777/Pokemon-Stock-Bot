@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-07T02:05:31.533Z",
-    "message": "🚨 <b>Back in stock</b>\nX-Playground - Trading Cards (confirmed Shopify)\n\n• Pokémon TCG: MEGA 30th Celebration Booster Pack (Japanese) — $14.00\n  https://x-playground.com/products/pokemon-tcg-mega-30th-celebration-booster-pack-japanese"
-  },
-  {
     "timestamp": "2026-10-07T02:14:22.558Z",
     "message": "🆕 <b>New listing(s) detected</b>\nThe Card Cave - Pokemon\n\n• POKEMON TCG JAPANESE - Storm Emeralda M6 Booster Box — $144.99 (listed, not yet orderable)\n  https://thecardcave.com.au/products/pokemon-tcg-japanese-storm-emeralda-m6-booster-box"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-16T15:34:12.499Z",
     "message": "🆕 <b>NEW LISTINGS</b>\n\n<b>Low Pop Trading Co</b>\n🔥 <a href=\"https://www.lowpop.com.au/products/shiny-treasures-booster-box\">Shiny Treasures EX - Booster Box</a> — <b>$179.95</b> <i>(RRP ~$250)</i>"
+  },
+  {
+    "timestamp": "2026-12-17T00:03:50.250Z",
+    "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Good Games TCG - Pokemon (product feed)\n• Big W - Pokemon TCG\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 832 sealed listings this run (175 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
   }
 ]
