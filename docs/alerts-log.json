@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-07T05:05:37.015Z",
-    "message": "🚨 <b>Back in stock</b>\nTroll Australia - Pokemon TCG\n\n• Nidorina - 101 (30th Celebration) (101) (ME: Mega Evolution Promo) (MEP) — $3.00\n  https://www.trollaustralia.com.au/products/nidorina-101-30th-celebration-101-me-mega-evolution-promo-mep"
-  },
-  {
     "timestamp": "2026-10-07T05:40:42.564Z",
     "message": "🆕 <b>New listing(s) detected</b>\nGD Games - Pokemon (confirmed Shopify)\n\n• Storm Emerald Booster Box - Japanese Pokemon TCG — $139.95 (in stock)\n  https://www.gdgames.com.au/products/storm-emerald-booster-box-japanese-pokemon-tcg"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-19T05:23:27.767Z",
     "message": "🚨 <b>BACK IN STOCK</b>\n\n<b>Gameology - Pokemon Preorders</b>\n🔥 <a href=\"https://www.gameology.com.au/products/pokemon-tcg-mega-evolution-flowing-fists-booster-box-x-6-case\">TCG Mega Evolution Flowing Fists Booster Box X 6 (Case)</a> — <b>$1819.95</b> <i>(RRP ~$1600)</i>  📈+14%"
+  },
+  {
+    "timestamp": "2026-12-20T00:03:51.240Z",
+    "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Good Games TCG - Pokemon (product feed)\n• Big W - Pokemon TCG\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 809 sealed listings this run (171 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
   }
 ]
