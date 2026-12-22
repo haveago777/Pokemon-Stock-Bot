@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-07T13:50:41.460Z",
-    "message": "🆕 <b>New listing(s) detected</b>\nX-Playground - Trading Cards (confirmed Shopify)\n\n• Pokémon TCG: Mega Evolution Delta Reign Single Booster Pack — $9.00 (in stock)\n  https://x-playground.com/products/pokemon-tcg-mega-evolution-delta-reign-single-booster-pack\n• Pokémon TCG: Mega Evolution Delta Reign Three Booster Blister — $29.00 (in stock)\n  https://x-playground.com/products/pokemon-tcg-mega-evolution-delta-reign-three-booster-blister"
-  },
-  {
     "timestamp": "2026-10-07T16:35:42.994Z",
     "message": "🚨 <b>Back in stock</b>\nLight of Cards (confirmed Shopify)\n\n• Pokémon TCG - Mega Kangaskhan ex Box — $99.99\n  https://lightofcards.com.au/products/pokemon-tcg-mega-kangaskhan-ex-box\n• Pokémon TCG - Mega Lucario Ex Premium Figure Collection — $139.99\n  https://lightofcards.com.au/products/pokemon-tcg-mega-lucario-ex-premium-figure-collection\n• Pokemon TCG MEGA - M6a - 30th Celebration Booster Box - JP — $329.99 (~+10% over retail)\n  https://lightofcards.com.au/products/sealed-pokemon-tcg-m6a-30th-celebration-booster-box-jp"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-22T00:01:34.450Z",
     "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Big W - Pokemon TCG\n• Good Games TCG - Pokemon (product feed)\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 814 sealed listings this run (176 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
+  },
+  {
+    "timestamp": "2026-12-22T06:51:07.854Z",
+    "message": "📍 <b>NEARBY SIGNAL</b> (3216)\nNearby - EB Games Pokemon\n• postcode 3216 mentioned\nhttps://www.ebgames.com.au/featured/pokemon-trading-card-game\n<i>Open the page and enter your postcode to confirm store stock.</i>"
   }
 ]
