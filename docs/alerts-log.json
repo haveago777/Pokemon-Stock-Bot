@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-07T19:20:44.594Z",
-    "message": "🚨 <b>Back in stock</b>\nLight of Cards (confirmed Shopify)\n\n• Pokémon TCG - Mega Kangaskhan ex Box — $104.99\n  https://lightofcards.com.au/products/pokemon-tcg-mega-kangaskhan-ex-box\n• Pokémon TCG - Mega Lucario Ex Premium Figure Collection — $146.99\n  https://lightofcards.com.au/products/pokemon-tcg-mega-lucario-ex-premium-figure-collection\n• Pokemon TCG MEGA - M6a - 30th Celebration Booster Box - JP — $346.49 (~+15% over retail)\n  https://lightofcards.com.au/products/sealed-pokemon-tcg-m6a-30th-celebration-booster-box-jp"
-  },
-  {
     "timestamp": "2026-10-07T23:40:41.332Z",
     "message": "🆕 <b>New listing(s) detected</b>\nHobbyco - Trading Card Games\n\n• TCG Pokemon 2-Pack Blister 1pc — $21.99 (listed, not yet orderable)\n  https://www.hobbyco.com.au/products/tcg-pokemon-2-pack-blister-1pc"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-23T00:02:07.555Z",
     "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 1 blocked, 1 other failures.\n\n🚫 Blocked by anti-bot (1):\n• Big W - Pokemon TCG\n\n⚠️ Other failures (1):\n• Good Games TCG - Pokemon (product feed)\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 802 sealed listings this run (176 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
+  },
+  {
+    "timestamp": "2026-12-23T03:19:03.079Z",
+    "message": "🚨 <b>BACK IN STOCK</b>\n\n<b>Low Pop Trading Co</b>\n🔥 <a href=\"https://www.lowpop.com.au/products/pokemon-tcg-mega-evolution-flowing-fists-booster-copy\">Mega Evolution - Flowing Fists Booster Bundle</a> — <b>$54.99</b> <i>(RRP ~$55)</i>\n🔥 <a href=\"https://www.lowpop.com.au/products/pokemon-tcg-mega-evolution-flowing-fists-booster-bundle-copy\">Mega Evolution - Flowing Fists Elite Trainer Box</a> — <b>$119.99</b> <i>(RRP ~$125)</i>"
   }
 ]
