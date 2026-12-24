@@ -1218,15 +1218,15 @@
       "pokemon-japanese-tcg-aura-seeker-m7-booster-box",
       "pokemon-tcg-chaos-rising-elite-trainer-box-1"
     ],
-    "checkedAt": "2026-12-24T15:11:04.967Z"
+    "checkedAt": "2026-12-24T15:16:03.078Z"
   },
   "ZiNG Pop Culture - Pokemon TCG": {
-    "hash": "-be9858",
-    "checkedAt": "2026-12-24T15:11:09.516Z"
+    "hash": "-3fcv6l",
+    "checkedAt": "2026-12-24T15:16:08.980Z"
   },
   "Pokemon Center Australia - TCG": {
     "hash": "0",
-    "checkedAt": "2026-12-24T15:11:09.438Z"
+    "checkedAt": "2026-12-24T15:16:08.984Z"
   },
   "Good Games - Pokemon TCG": {
     "itemUrls": [],
@@ -2026,7 +2026,7 @@
       "cgc8-5-1999-pokemon-pikachu-black-star-promo-25-mewtwo-strikes-back",
       "cgc8-2021-pokemon-charizard-vmax-sv107-sv122-shining-fates"
     ],
-    "checkedAt": "2026-12-24T15:11:06.406Z"
+    "checkedAt": "2026-12-24T15:16:05.370Z"
   },
   "Amazon AU - Pokemon TCG search (unreliable, heavy bot-blocking)": {
     "hash": "-cf3tqc",
@@ -2077,7 +2077,7 @@
       "pokemon-tcg-30th-celebration-pokemon-ex-box",
       "pokemon-tcg-30th-celebration-knock-out-collection"
     ],
-    "checkedAt": "2026-12-24T15:11:04.368Z"
+    "checkedAt": "2026-12-24T15:16:03.025Z"
   },
   "Mr Toys Toyworld - Pokemon TCG (confirmed bot-blocked)": {
     "hash": "p7etvs",
@@ -2134,7 +2134,7 @@
       "pokemon-tcg-30th-celebration-mini-tin-assorted",
       "pokemon-tcg-30th-celebration-booster-pack"
     ],
-    "checkedAt": "2026-12-24T15:11:04.448Z"
+    "checkedAt": "2026-12-24T15:16:03.035Z"
   },
   "Puck & Son TCG - Pokemon (Wix site, not Shopify)": {
     "hash": "-3wyj5n",
@@ -2215,7 +2215,7 @@
       "preorder-pokemon-tcg-mega-evolutions-flowing-fists-booster-bundle",
       "preorder-pokemon-tcg-mega-evolutions-flowing-fists-elite-trainer-box"
     ],
-    "checkedAt": "2026-12-24T15:11:06.337Z"
+    "checkedAt": "2026-12-24T15:16:06.183Z"
   },
   "Gameology - Pokemon Preorders": {
     "mode": "v3-sealed-positive",
@@ -2267,7 +2267,7 @@
       "pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box",
       "pokemon-tcg-mega-evolution-flowing-fists-booster-box-x-6-case"
     ],
-    "checkedAt": "2026-12-24T15:11:04.883Z"
+    "checkedAt": "2026-12-24T15:16:04.326Z"
   },
   "Gametraders Seaford - Pokemon TCG": {
     "mode": "v3-sealed-positive",
@@ -2276,7 +2276,7 @@
       "pokemon-tcg-scarlet-violet-destined-rivals-elite-trainer-box",
       "pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box"
     ],
-    "checkedAt": "2026-12-24T15:11:04.656Z"
+    "checkedAt": "2026-12-24T15:16:04.172Z"
   },
   "Mind Games - Pokemon (WooCommerce, not Shopify)": {
     "mode": "v2-all-pokemon",
@@ -2348,7 +2348,7 @@
       "tcg-pokemon-mega-evolution-delta-reign-elite-trainer-box",
       "tcg-pokemon-mega-evolution-delta-reign-booster-bundle"
     ],
-    "checkedAt": "2026-12-24T15:11:05.426Z"
+    "checkedAt": "2026-12-24T15:16:04.711Z"
   },
   "Card Traders Australia - Pokemon Sealed": {
     "mode": "v3-sealed-positive",
@@ -2364,6 +2364,11 @@
         "price": "$40.00"
       },
       {
+        "handle": "pokemon-triple-whammy-tin-slaking",
+        "available": true,
+        "price": "$40.00"
+      },
+      {
         "handle": "pokemon-first-partner-illustration-collection-series-2",
         "available": true,
         "price": "$70.00"
@@ -2372,11 +2377,6 @@
         "handle": "pokemon-black-kyurem-ex-box",
         "available": true,
         "price": "$70.00"
-      },
-      {
-        "handle": "pokemon-triple-whammy-tin-slaking",
-        "available": true,
-        "price": "$40.00"
       },
       {
         "handle": "pokemon-vibrant-paldea-mini-tin-ceruledge",
@@ -2801,7 +2801,7 @@
       "pokemon-miscellaneous-cards-products-deck-crafters-collection-meowth-ex",
       "pokemon-mega-kangaskhan-ex-box"
     ],
-    "checkedAt": "2026-12-24T15:11:05.392Z"
+    "checkedAt": "2026-12-24T15:16:05.668Z"
   },
   "Troll Australia - Pokemon TCG": {
     "mode": "v3-sealed-positive",
@@ -3003,7 +3003,7 @@
       "30th-celebration-card-set-chespin-fennekin-froakie",
       "30th-celebration-card-set-set-of-9"
     ],
-    "checkedAt": "2026-12-24T15:11:07.290Z"
+    "checkedAt": "2026-12-24T15:16:05.946Z"
   },
   "PokeTrader Australia": {
     "mode": "v3-sealed-positive",
@@ -3413,7 +3413,7 @@
       "pokemon-tcg-delta-reign-booster-bundle",
       "pokemon-tcg-delta-reign-elite-trainer-box"
     ],
-    "checkedAt": "2026-12-24T15:11:07.373Z"
+    "checkedAt": "2026-12-24T15:16:06.062Z"
   },
   "Gamers Combined - Pokemon TCG": {
     "mode": "v3-sealed-positive",
@@ -3820,7 +3820,7 @@
       "pokemon-card-sword-shield-vmax-japanese-triple-starter-set-available-now",
       "4-x-pack-ultra-pro-one-touch-magnetic-case-23pt-holds-pokemon-not-35pt"
     ],
-    "checkedAt": "2026-12-24T15:11:06.256Z"
+    "checkedAt": "2026-12-24T15:16:05.443Z"
   },
   "The Card Cave - Pokemon": {
     "mode": "v3-sealed-positive",
@@ -3944,7 +3944,7 @@
       "pokemon-tcg-japanese-pokemon-go-s10b-booster-box",
       "pokemon-tcg-scarlet-violet-base-set-etb"
     ],
-    "checkedAt": "2026-12-24T15:11:07.227Z"
+    "checkedAt": "2026-12-24T15:16:05.994Z"
   },
   "Trading Card Masters - Pokemon": {
     "products": [],
@@ -13221,7 +13221,7 @@
       "https://www.goodgames.com.au/products/pokemon-tcg-30th-celebration-battle-deck-espeon-ex",
       "https://www.goodgames.com.au/products/pokemon-tcg-30th-celebration-battle-deck-umbreon-ex"
     ],
-    "checkedAt": "2026-12-24T15:11:04.312Z"
+    "checkedAt": "2026-12-24T15:16:03.729Z"
   },
   "Target AU - Pokemon TCG": {
     "mode": "v3-sealed-positive",
@@ -13237,7 +13237,7 @@
       "https://www.target.com.au/p/pokemon-tcg-scarlet-violet-journey-together-blister-pack-assorted/71070100",
       "https://www.target.com.au/p/pokemon-tcg-deck-crafter-s-collection/73493303"
     ],
-    "checkedAt": "2026-12-24T15:11:10.683Z"
+    "checkedAt": "2026-12-24T15:16:09.986Z"
   },
   "Gametraders Southpoint ACT - Pokemon Trading Card (verified collection path)": {
     "mode": "v3-sealed-positive",
@@ -13252,7 +13252,7 @@
       "pokemon-tcg-charizard-ex-premium-collection",
       "pokemon-tcg-scarlet-violet-6-5-shrouded-fable-mini-tins-box-of-10"
     ],
-    "checkedAt": "2026-12-24T15:11:04.691Z"
+    "checkedAt": "2026-12-24T15:16:04.175Z"
   },
   "Gametraders Rouse Hill - Pokemon (verified collection path)": {
     "mode": "v3-sealed-positive",
@@ -13260,7 +13260,7 @@
     "knownHandles": [
       "pokemon-tcg-mega-lucario-ex-league-battle-deck"
     ],
-    "checkedAt": "2026-12-24T15:11:04.804Z"
+    "checkedAt": "2026-12-24T15:16:04.174Z"
   },
   "Gametraders Chermside - Pokemon (verified collection path)": {
     "mode": "v3-sealed-positive",
@@ -13278,7 +13278,7 @@
       "pokemon-sylveon-pop-vinyl",
       "pokemon-lucario-pop-vinyl"
     ],
-    "checkedAt": "2026-12-24T15:11:04.866Z"
+    "checkedAt": "2026-12-24T15:16:04.241Z"
   },
   "Good Games TCG - Pokemon (product feed)": {
     "mode": "v3-sealed-positive",
@@ -13308,7 +13308,7 @@
       "pokemon-tcg-dream-painting-eevee-friends-s-chinese-blind-box",
       "pokemon-tcg-mega-evolution-delta-reign-build-and-battle-box"
     ],
-    "checkedAt": "2026-12-24T15:11:05.646Z"
+    "checkedAt": "2026-12-24T15:16:04.447Z"
   },
   "ACE Collectibles - Pokemon Pre-Order (Adelaide, confirmed Shopify)": {
     "mode": "v3-sealed-positive",
@@ -13323,7 +13323,7 @@
     "knownHandles": [
       "pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box-pre-order"
     ],
-    "checkedAt": "2026-12-24T15:11:05.742Z"
+    "checkedAt": "2026-12-24T15:16:04.582Z"
   },
   "One Stop Poke Shop (Sydney, confirmed Shopify)": {
     "mode": "v3-sealed-positive",
@@ -13595,7 +13595,7 @@
       "pokemon-tcg-pitch-black-elite-trainer-box",
       "pokemon-tcg-delta-reign-booster-bundle-in-store-only"
     ],
-    "checkedAt": "2026-12-24T15:11:06.215Z"
+    "checkedAt": "2026-12-24T15:16:05.412Z"
   },
   "Kawaii Collector (confirmed Shopify)": {
     "mode": "v3-sealed-positive",
@@ -13891,7 +13891,7 @@
       "pokemon-tcg-polteageist-v-box",
       "pokemon-day-2027-collection-pokemon-tcg"
     ],
-    "checkedAt": "2026-12-24T15:11:06.199Z"
+    "checkedAt": "2026-12-24T15:16:04.849Z"
   },
   "Cherry Collectables - Booster Boxes (confirmed Shopify)": {
     "mode": "v3-sealed-positive",
@@ -13947,7 +13947,7 @@
       "pokemon-tcg-mega-evolution-flowing-fists-booster-box",
       "pokemon-tcg-japanese-m7-aura-seeker-booster-box"
     ],
-    "checkedAt": "2026-12-24T15:11:06.741Z"
+    "checkedAt": "2026-12-24T15:16:05.401Z"
   },
   "Games Empire - Pokemon (confirmed Shopify)": {
     "mode": "v3-sealed-positive",
@@ -13978,7 +13978,7 @@
       "pokemon-tcg-league-battle-deck-miraidon-ex",
       "pokemon-tcg-urshifu-vmax-league-battle-deck-rapid-strike-blue"
     ],
-    "checkedAt": "2026-12-24T15:11:06.433Z"
+    "checkedAt": "2026-12-24T15:16:05.221Z"
   },
   "Trainer Town - Pokemon (confirmed Shopify)": {
     "mode": "v3-sealed-positive",
@@ -14089,7 +14089,7 @@
       "pokemon-tcg-delta-reign-booster-box-sealed-case",
       "pokemon-tcg-flowing-fists-elite-trainer-box"
     ],
-    "checkedAt": "2026-12-24T15:11:06.820Z"
+    "checkedAt": "2026-12-24T15:16:05.302Z"
   },
   "Treasure Collectables (confirmed Shopify)": {
     "mode": "v3-sealed-positive",
@@ -14167,7 +14167,7 @@
       "pokemon-tcg-pokemon-day-2026-collection",
       "delta-reign-elite-trainer-box"
     ],
-    "checkedAt": "2026-12-24T15:11:06.843Z"
+    "checkedAt": "2026-12-24T15:16:05.606Z"
   },
   "Northern Beaches Pokemon (WooCommerce, page watch)": {
     "mode": "v2-all-pokemon",
@@ -14344,7 +14344,7 @@
       "mega-greninja-ex-premium-collection-pokemon-tcg",
       "delta-reign-elite-trainer-box-box-damage-pokemon-tcg"
     ],
-    "checkedAt": "2026-12-24T15:11:07.409Z"
+    "checkedAt": "2026-12-24T15:16:05.856Z"
   },
   "Eclipse Games - Pokemon TCG": {
     "mode": "v3-sealed-positive",
@@ -15093,7 +15093,7 @@
       "pokemon-tcg-m6-storm-emeralda-booster-box-japanese",
       "pokemon-tcg-mega-kangaskhan-ex-box"
     ],
-    "checkedAt": "2026-12-24T15:11:06.899Z"
+    "checkedAt": "2026-12-24T15:16:05.983Z"
   },
   "GD Games - Pokemon (confirmed Shopify)": {
     "mode": "v3-sealed-positive",
@@ -15367,7 +15367,7 @@
       "mega-kangaskhan-ex-box-pokemon-tcg",
       "premium-clear-magnetic-acrylic-case-for-30th-celebration-ultra-premium-collection-pokemon-tcg"
     ],
-    "checkedAt": "2026-12-24T15:11:07.111Z"
+    "checkedAt": "2026-12-24T15:16:05.753Z"
   },
   "TC Game - Japanese Booster Boxes (confirmed Shopify)": {
     "mode": "v2-all-pokemon",
@@ -16055,7 +16055,7 @@
       "pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
       "pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box"
     ],
-    "checkedAt": "2026-12-24T15:11:06.959Z"
+    "checkedAt": "2026-12-24T15:16:05.704Z"
   },
   "Urban Empire Collectables - Pokemon (Newcastle, confirmed Shopify)": {
     "mode": "v3-sealed-positive",
@@ -16204,7 +16204,7 @@
       "pokemon-galar-power-mini-tin-sealed-2-booster-packs-assorted",
       "2024-pokemon-world-championship-deck-crushing-thorn-cifuentes"
     ],
-    "checkedAt": "2026-12-24T15:11:07.422Z"
+    "checkedAt": "2026-12-24T15:16:05.961Z"
   },
   "Low Pop Trading Co - Pokemon (confirmed Shopify)": {
     "mode": "v3-sealed-positive",
@@ -16398,7 +16398,7 @@
       "pokemon-tcg-mega-evolution-flowing-fists-booster-bundle-copy",
       "shiny-treasures-booster-box"
     ],
-    "checkedAt": "2026-12-24T15:11:07.051Z"
+    "checkedAt": "2026-12-24T15:16:05.799Z"
   },
   "EB Games - Pokemon TCG featured page": {
     "hash": "-ho9qy7",
@@ -16885,7 +16885,7 @@
       "pokemon-tcg-first-partner-illustration-collection-case-series-3",
       "pokemon-tcg-scarlet-violet-prismatic-evolutions-poster-collection-case"
     ],
-    "checkedAt": "2026-12-24T15:11:07.120Z"
+    "checkedAt": "2026-12-24T15:16:05.813Z"
   },
   "Goldfields Games (Castlemaine VIC, confirmed Shopify)": {
     "mode": "v2-all-pokemon",
@@ -17975,7 +17975,7 @@
       "pokemon-tcg-mega-lucario-ex-league-battle-deck-60-cards-mega-evolution-series",
       "pokemon-tcg-30th-celebration-ditto-premium-collection"
     ],
-    "checkedAt": "2026-12-24T15:11:07.353Z"
+    "checkedAt": "2026-12-24T15:16:06.442Z"
   },
   "Light of Cards (confirmed Shopify)": {
     "mode": "v3-sealed-positive",
@@ -18155,7 +18155,7 @@
       "sealed-pokemon-tcg-mega-evolution-me06-delta-reign-booster-box",
       "sealed-pokemon-tcg-aura-seeker-m7-japanese-booster-box"
     ],
-    "checkedAt": "2026-12-24T15:11:09.264Z"
+    "checkedAt": "2026-12-24T15:16:06.280Z"
   },
   "priceCalib": {
     "last": "2026-12-03T11:26:03.122Z"
@@ -18233,8 +18233,8 @@
     "checkedAt": "2026-10-13T02:41:11.796Z"
   },
   "EB Games - Pokemon TCG": {
-    "hash": "-xows81",
-    "checkedAt": "2026-12-24T15:11:09.596Z"
+    "hash": "-e5cn3t",
+    "checkedAt": "2026-12-24T15:16:08.017Z"
   },
   "JB Hi-Fi - Pokemon TCG search": {
     "mode": "v3-sealed-positive",
@@ -18244,11 +18244,11 @@
     "knownUrls": [
       "https://www.jbhifi.com.au/products/hubbl-4k-streaming-box"
     ],
-    "checkedAt": "2026-12-24T15:11:10.098Z"
+    "checkedAt": "2026-12-24T15:16:09.469Z"
   },
   "Nearby - EB Games Pokemon": {
-    "hash": "-rt85zv",
-    "checkedAt": "2026-12-24T15:11:09.503Z"
+    "hash": "-1mon72",
+    "checkedAt": "2026-12-24T15:16:08.115Z"
   },
   "Nearby - JB Hi-Fi Pokemon search": {
     "mode": "v3-sealed-positive",
@@ -18258,7 +18258,7 @@
     "knownUrls": [
       "https://www.jbhifi.com.au/products/hubbl-4k-streaming-box"
     ],
-    "checkedAt": "2026-12-24T15:11:10.665Z"
+    "checkedAt": "2026-12-24T15:16:09.947Z"
   },
   "Target - Pokemon TCG (Constructor API)": {
     "mode": "v3-sealed-positive",
@@ -18275,7 +18275,7 @@
       "P_89074954",
       "P_110306991"
     ],
-    "checkedAt": "2026-12-24T15:11:03.811Z"
+    "checkedAt": "2026-12-24T15:16:02.655Z"
   },
   "Kmart - Pokemon TCG (Constructor API)": {
     "mode": "v3-sealed-positive",
@@ -18311,14 +18311,14 @@
         "price": "$20.00"
       },
       {
-        "handle": "P_43556670",
-        "available": false,
-        "price": "$18.00"
-      },
-      {
         "handle": "P_43818617",
         "available": false,
         "price": "$54.00"
+      },
+      {
+        "handle": "P_43556670",
+        "available": false,
+        "price": "$18.00"
       },
       {
         "handle": "P_43818624",
@@ -18371,11 +18371,6 @@
         "price": "$20.00"
       },
       {
-        "handle": "P_43172382",
-        "available": false,
-        "price": "$6.00"
-      },
-      {
         "handle": "P_43556687",
         "available": false,
         "price": "$45.00"
@@ -18389,6 +18384,11 @@
         "handle": "P_43556700",
         "available": false,
         "price": "$40.00"
+      },
+      {
+        "handle": "P_43172382",
+        "available": false,
+        "price": "$6.00"
       },
       {
         "handle": "P_43612154",
@@ -18477,7 +18477,7 @@
       "P_43718672",
       "P_43615629"
     ],
-    "checkedAt": "2026-12-24T15:11:03.881Z"
+    "checkedAt": "2026-12-24T15:16:02.877Z"
   },
   "priceRefs": {
     "\\btin\\b": 35
