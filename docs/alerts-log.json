@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-08T02:05:35.127Z",
-    "message": "🆕 <b>New listing(s) detected</b>\nRaptor Games - Pokemon\n\n• Galarian Zapdos SWSH283 Promo Sword & Shield Promo Holo NM/M — $8.00 (in stock)\n  https://raptorgames.com/products/galarian-zapdos-swsh283-promo-sword-shield-promo-holo-nmm-101304\n• Galarian Articuno SWSH282 Promo Sword & Shield Promo Holo NM/M — $10.00 (in stock)\n  https://raptorgames.com/products/galarian-articuno-swsh282-promo-sword-shield-promo-holo-nmm-273969\n• Greninja XY162 Promo XY Promo Holo MP — $15.00 (in stock)\n  https://raptorgames.com/products/greninja-xy162-promo-xy-promo-holo-mp-261292"
-  },
-  {
     "timestamp": "2026-10-08T02:40:38.913Z",
     "message": "🚨 <b>Back in stock</b>\nTroll Australia - Pokemon TCG\n\n• Nidorina - 101 (30th Celebration) (101) (ME: Mega Evolution Promo) (MEP) — $3.00\n  https://www.trollaustralia.com.au/products/nidorina-101-30th-celebration-101-me-mega-evolution-promo-mep"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-26T00:01:31.823Z",
     "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Big W - Pokemon TCG\n• Good Games TCG - Pokemon (product feed)\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 814 sealed listings this run (171 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
+  },
+  {
+    "timestamp": "2026-12-26T00:56:04.165Z",
+    "message": "🚨 <b>BACK IN STOCK</b>\n\n<b>Drop Store Collectables</b>\n🔥 <a href=\"https://dropstore.com.au/products/delta-reign-elite-trainer-box-box-damage-pokemon-tcg\">Delta Reign Elite Trainer Box (Box Damage)</a> — <b>$250.00</b> <i>(RRP ~$125)</i>  📈+100%"
   }
 ]
