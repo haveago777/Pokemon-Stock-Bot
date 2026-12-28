@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-08T06:10:40.085Z",
-    "message": "🔔 <b>Page changed</b>\nKmart - Pokemon TCG search\nNote: none of \"30th\" found in the text — could be unrelated.\nhttps://www.kmart.com.au/search/?q=pokemon%20tcg%2030th"
-  },
-  {
     "timestamp": "2026-10-08T06:30:51.277Z",
     "message": "🚨 <b>Back in stock</b>\nRaptor Games - Pokemon\n\n• Pokémon TCG: 2-Pack Blister - Zarude — $25.00\n  https://raptorgames.com/products/pokemon-tcg-2-pack-blister-zarude"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-28T03:46:02.613Z",
     "message": "🚨 <b>BACK IN STOCK</b>\n\n<b>The Card Cave</b>\n🔥 <a href=\"https://thecardcave.com.au/products/pokemon-tcg-chaos-rising-elite-trainer-box\">Chaos Rising Elite Trainer Box</a> — <b>$129.99</b> <i>(RRP ~$125)</i>  📈+4%"
+  },
+  {
+    "timestamp": "2026-12-28T06:31:20.911Z",
+    "message": "🚨 <b>BACK IN STOCK</b>\n\n<b>The Card Cave</b>\n🔥 🇯🇵 <a href=\"https://thecardcave.com.au/products/pokemon-tcg-japanese-night-wanderer-booster-box-sv6a\">TCG JAPANESE - Night Wanderer Booster Box SV6a</a> — <b>$159.99</b> <i>(JP ref ~$160)</i>\n🔥 🇯🇵 <a href=\"https://thecardcave.com.au/products/pokemon-tcg-japanese-cyber-judge-booster-box-sv5m\">TCG JAPANESE - Cyber Judge Booster Box SV5M</a> — <b>$149.99</b> <i>(JP ref ~$160)</i>\n🔥 🇯🇵 <a href=\"https://thecardcave.com.au/products/pokemon-tcg-japanese-wild-force-booster-box-sv5k\">TCG JAPANESE - Wild Force Booster Box SV5K</a> — <b>$174.99</b> <i>(JP ref ~$160)</i>  📈+9%\n🔥 🇯🇵 <a href=\"https://thecardcave.com.au/products/pokemon-tcg-japanese-ancient-roar-booster-box-sv4k\">TCG JAPANESE - Ancient Roar Booster Box SV4K</a> — <b>$159.99</b> <i>(JP ref ~$160)</i>\n🔥 🇯🇵 <a href=\"https://thecardcave.com.au/products/pokemon-tcg-japanese-violet-ex-booster-box-sv1v\">TCG JAPANESE - Violet ex Booster Box SV1V</a> — <b>$149.99</b> <i>(JP ref ~$160)</i>\n🔥 🇯🇵 <a href=\"https://thecardcave.com.au/products/pokemon-tcg-japanese-nihil-zero-booster-box-m3\">TCG JAPANESE - Nihil Zero Booster Box M3</a> — <b>$109.99</b> <i>(JP ref ~$160)</i>\n🔥 🇯🇵 <a href=\"https://thecardcave.com.au/products/pokemon-tcg-japanese-abyss-eye-booster-box-m5\">TCG JAPANESE - Abyss Eye Booster Box M5</a> — <b>$109.99</b> <i>(JP ref ~$160)</i>"
   }
 ]
