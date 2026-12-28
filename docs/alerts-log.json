@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-08T04:10:40.018Z",
-    "message": "🔔 <b>Page changed</b>\nKmart - Pokemon TCG search\nNote: none of \"30th\" found in the text — could be unrelated.\nhttps://www.kmart.com.au/search/?q=pokemon%20tcg%2030th"
-  },
-  {
     "timestamp": "2026-10-08T05:05:36.326Z",
     "message": "🆕 <b>New listing(s) detected</b>\nThe Card Cave - Pokemon\n\n• POKEMON TCG - Hoopa V SWSH176/307 SWSH Sword & Shield Promo Cards - Promo — $0.00 (listed, not yet orderable)\n  https://thecardcave.com.au/products/pokemon-tcg-hoopa-v-swsh176-307-swsh-sword-shield-promo-cards-promo"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-28T00:03:59.159Z",
     "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Good Games TCG - Pokemon (product feed)\n• Big W - Pokemon TCG\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 811 sealed listings this run (164 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
+  },
+  {
+    "timestamp": "2026-12-28T03:41:11.579Z",
+    "message": "🚨 <b>BACK IN STOCK</b>\n\n<b>The Card Cave</b>\n🔥 <a href=\"https://thecardcave.com.au/products/pokemon-tcg-perfect-order-elite-trainer-box\">Perfect Order Elite Trainer Box</a> — <b>$109.99</b> <i>(RRP ~$125)</i>"
   }
 ]
