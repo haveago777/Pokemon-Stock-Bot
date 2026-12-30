@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-08T07:20:43.282Z",
-    "message": "🆕 <b>New listing(s) detected</b>\nDrop Store Collectables - Pokemon (confirmed Shopify)\n\n• Team Rocket's Mewtwo ex Box | Pokemon TCG — $119.95 (listed, not yet orderable)\n  https://dropstore.com.au/products/team-rockets-mewtwo-ex-box-pokemon-tcg"
-  },
-  {
     "timestamp": "2026-10-08T10:40:44.173Z",
     "message": "🆕 <b>New listing(s) detected</b>\nOne Stop Poke Shop (Sydney, confirmed Shopify)\n\n• Pokemon TCG: 100 Starter Deck 2025 (Japanese) — $25.00 (in stock)\n  https://onestoppokeshop.com.au/products/pokemon-tcg-100-starter-deck-2025-japanese"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-29T12:23:59.212Z",
     "message": "🚨 <b>BACK IN STOCK</b>\n\n<b>Drop Store Collectables</b>\n🔥 <a href=\"https://dropstore.com.au/products/delta-reign-elite-trainer-box-box-damage-pokemon-tcg\">Delta Reign Elite Trainer Box (Box Damage)</a> — <b>$250.00</b> <i>(RRP ~$125)</i>  📈+100%"
+  },
+  {
+    "timestamp": "2026-12-30T00:01:27.719Z",
+    "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Big W - Pokemon TCG\n• Good Games TCG - Pokemon (product feed)\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 830 sealed listings this run (178 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
   }
 ]
