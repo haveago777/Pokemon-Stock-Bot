@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-08T10:40:44.173Z",
-    "message": "🆕 <b>New listing(s) detected</b>\nOne Stop Poke Shop (Sydney, confirmed Shopify)\n\n• Pokemon TCG: 100 Starter Deck 2025 (Japanese) — $25.00 (in stock)\n  https://onestoppokeshop.com.au/products/pokemon-tcg-100-starter-deck-2025-japanese"
-  },
-  {
     "timestamp": "2026-10-08T19:10:40.856Z",
     "message": "🚨 <b>Back in stock</b>\nLight of Cards (confirmed Shopify)\n\n• Pokémon TCG - Mega Kangaskhan ex Box — $99.99\n  https://lightofcards.com.au/products/pokemon-tcg-mega-kangaskhan-ex-box\n• Pokémon TCG - Mega Lucario Ex Premium Figure Collection — $139.99\n  https://lightofcards.com.au/products/pokemon-tcg-mega-lucario-ex-premium-figure-collection\n• Pokemon TCG MEGA - M6a - 30th Celebration Booster Box - JP — $329.99 (~+10% over retail)\n  https://lightofcards.com.au/products/sealed-pokemon-tcg-m6a-30th-celebration-booster-box-jp"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-30T00:01:27.719Z",
     "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Big W - Pokemon TCG\n• Good Games TCG - Pokemon (product feed)\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 830 sealed listings this run (178 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
+  },
+  {
+    "timestamp": "2026-12-30T00:38:56.518Z",
+    "message": "🚨 <b>BACK IN STOCK</b>\n\n<b>Cherry Collectables - Booster Boxes</b>\n🔥 🇯🇵 <a href=\"https://www.cherrycollectables.com.au/products/pokemon-tcg-japanese-m7-aura-seeker-booster-box\">TCG JAPANESE [ m7 ] Aura Seeker Booster Box</a> — <b>$99.99</b> <i>(JP ref ~$160)</i>"
   }
 ]
