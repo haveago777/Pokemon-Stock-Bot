@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-08T23:25:33.585Z",
-    "message": "🚨 <b>Back in stock</b>\nRaptor Games - Pokemon\n\n• Pokemon TCG: 30th Celebration Mini Tin — $60.00\n  https://raptorgames.com/products/preorder-pokemon-tcg-30th-celebration-mini-tin"
-  },
-  {
     "timestamp": "2026-10-09T00:01:03.938Z",
     "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n48 source(s) reachable, 8 not.\nNot reachable right now:\n• Pokemon Center Australia - TCG\n• OVERHAULED Games - Pokemon 30th Anniversary (confirmed bot-blocked)\n• Amazon AU - Pokemon TCG search (unreliable, heavy bot-blocking)\n• EB Games - Pokemon TCG featured page\n• Mr Toys Toyworld - Pokemon TCG (confirmed bot-blocked)\n• Kmart - Pokemon TCG search\n• TCG Collectors Australia - Pokemon\n• ZiNG Pop Culture - Pokemon TCG\n\n🧪 Self-test: 29/29 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2026-12-30T01:36:05.292Z",
     "message": "🚨 <b>BACK IN STOCK</b>\n\n<b>Light of Cards</b>\n🔥 🇯🇵 <a href=\"https://lightofcards.com.au/products/sealed-pokemon-tcg-aura-seeker-m7-japanese-booster-box\">[Sealed] Pokémon TCG - Aura Seeker M7 Japanese Booster Box</a> — <b>$7.99</b> <i>(JP ref ~$160)</i>"
+  },
+  {
+    "timestamp": "2026-12-30T01:46:02.495Z",
+    "message": "🆕 <b>NEW LISTINGS</b>\n\n<b>The Card Cave</b>\n🔥 <a href=\"https://thecardcave.com.au/products/pokemon-tcg-chaos-rising-booster-bundle\">Chaos Rising Booster Bundle</a> — <b>$62.99</b> <i>(RRP ~$55)</i>  📈+15%"
   }
 ]
