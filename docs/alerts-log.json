@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-09T06:40:39.627Z",
-    "message": "🆕 <b>New listing(s) detected</b>\nLow Pop Trading Co - Pokemon (confirmed Shopify)\n\n• Pokémon TCG: Phantasmal Flames - Booster Pack — $19.00 (in stock)\n  https://www.lowpop.com.au/products/pokemon-tcg-phantasmal-flames-booster-pack"
-  },
-  {
     "timestamp": "2026-10-09T11:45:42.265Z",
     "message": "🆕 <b>New listing(s) detected</b>\nHobby Collectors Australia - Pokemon Sealed (confirmed Shopify)\n\n• Pokémon TCG: Lycanroc V Battle Deck — $28.95 (listed, not yet orderable)\n  https://hobbycollectorsaustralia.com.au/products/pokemon-tcg-lycanroc-v-battle-deck\n• Pokemon TCG: Combined Powers Premium Collection — $99.00 (listed, not yet orderable)\n  https://hobbycollectorsaustralia.com.au/products/pokemon-tcg-combined-powers-premium-collection\n🔥 • Pokémon TCG - Scarlet & Violet Temporal Forces - Elite Trainer Box (Assorted) — $99.95 (listed, not yet orderable)\n  https://hobbycollectorsaustralia.com.au/products/pokemon-tcg-scarlet-violet-temporal-forces-elite-trainer-box-assorted\n• Pokémon TCG - Scarlet & Violet Surging Sparks - Booster Box — $359.00 (~+20% over retail) (listed, not yet orderable)\n  https://hobbycollectorsaustralia.com.au/products/pokemon-tcg-scarlet-violet-surging-sparks-booster-box\n• Pokémon TCG - Scarlet & Violet Surging Sparks - Booster Box Case — $1140.00 (listed, not yet orderable)\n  https://hobbycollectorsaustralia.com.au/products/pokemon-tcg-scarlet-violet-surging-sparks-booster-box-case\n• Pokémon TCG - Scarlet & Violet Twilight Masquerade - Booster Box — $179.95 (listed, not yet orderable)\n  https://hobbycollectorsaustralia.com.au/products/pokemon-tcg-scarlet-violet-twilight-masquerade-booster-box"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2027-01-02T00:01:21.610Z",
     "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Big W - Pokemon TCG\n• Good Games TCG - Pokemon (product feed)\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 844 sealed listings this run (188 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
+  },
+  {
+    "timestamp": "2027-01-02T11:05:33.850Z",
+    "message": "🆕 <b>NEW LISTINGS</b>\n\n<b>Drop Store Collectables</b>\n🔥 <a href=\"https://dropstore.com.au/products/chaos-rising-elite-trainer-box-minor-defect-pokemon-tcg\">Chaos Rising Elite Trainer Box - Minor Defect</a> — <b>$250.00</b> <i>(RRP ~$125)</i>  📈+100%"
   }
 ]
