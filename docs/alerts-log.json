@@ -1,9 +1,5 @@
 [
   {
-    "timestamp": "2026-10-09T06:35:34.251Z",
-    "message": "🆕 <b>New listing(s) detected</b>\nLow Pop Trading Co - Pokemon (confirmed Shopify)\n\n• Pokémon TCG: Prismatic Evolutions Booster Pack — $26.00 (in stock)\n  https://www.lowpop.com.au/products/prismatic-evolutions-booster-pack\n• Pokémon TCG: Prismatic Evolutions Mini Tin — $58.00 (in stock)\n  https://www.lowpop.com.au/products/pokemon-tcg-prismatic-evolutions-mini-tin"
-  },
-  {
     "timestamp": "2026-10-09T06:40:39.627Z",
     "message": "🆕 <b>New listing(s) detected</b>\nLow Pop Trading Co - Pokemon (confirmed Shopify)\n\n• Pokémon TCG: Phantasmal Flames - Booster Pack — $19.00 (in stock)\n  https://www.lowpop.com.au/products/pokemon-tcg-phantasmal-flames-booster-pack"
   },
@@ -1198,5 +1194,9 @@
   {
     "timestamp": "2027-01-01T00:01:24.710Z",
     "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Big W - Pokemon TCG\n• Good Games TCG - Pokemon (product feed)\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 842 sealed listings this run (187 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
+  },
+  {
+    "timestamp": "2027-01-02T00:01:21.610Z",
+    "message": "✅ <b>Daily heartbeat</b>\nBot is alive and running.\n44 source(s) reachable, 0 blocked, 2 other failures.\n\n⚠️ Other failures (2):\n• Big W - Pokemon TCG\n• Good Games TCG - Pokemon (product feed)\n\n🎯 <b>Watched sets:</b> none yet\n<i>New sets are added automatically when announced.</i>\n• Scanning 844 sealed listings this run (188 currently orderable)\n🏪 45 sources · retail filter +15% · priority alerts only\n\n🧪 Self-test: 34/34 checks passed - all bot logic working correctly.\n\nNo separate message means nothing new to report today."
   }
 ]
